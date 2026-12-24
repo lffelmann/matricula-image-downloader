@@ -8,19 +8,43 @@ This program automatically fetches the **correct image file** corresponding to a
 
 ---
 
-## ⚙️ Requirements
+## 📦 Installation
 
-Install dependencies:
+Install with [pipx](https://pipx.pypa.io/):
 
 ```bash
-pip install -r requirements.txt
+pipx install .
+```
+
+Or install in editable mode for development:
+
+```bash
+pipx install --editable .
+```
+
+To update after changing the source, reinstall:
+
+```bash
+pipx reinstall matricula-image-downloader
+```
+
+To uninstall:
+
+```bash
+pipx uninstall matricula-image-downloader
 ```
 
 ---
 
 ## ▶️ Usage
 
-Run the script:
+Run the installed CLI:
+
+```bash
+matricula-downloader
+```
+
+Alternatively, run the script directly:
 
 ```bash
 python main.py
