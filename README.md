@@ -44,10 +44,11 @@ Run the installed CLI:
 matricula-downloader
 ```
 
-Alternatively, run the script directly:
+Alternatively, install the dependencies and run the script directly:
 
-```bash
-python main.py
+`python -m pip install -r requirements.txt`
+
+`python main.py`
 ```
 
 Then paste any Matricula page URL, for example:
